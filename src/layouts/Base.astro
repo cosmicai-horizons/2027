@@ -72,7 +72,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
             <h2>{g.label}</h2>
             <ul>
               {g.logos.map((p) => (
-                <li><a href={p.url} rel="noopener" title={p.name}><img src={url(p.logo)} alt={p.name} style={`--h:${p.h}px`} /></a></li>
+                <li><a href={p.url} target="_blank" rel="noopener noreferrer" title={`${p.name} (opens in a new tab)`}><img src={url(p.logo)} alt={p.name} style={`--h:${p.h}px`} /></a></li>
               ))}
             </ul>
           </div>

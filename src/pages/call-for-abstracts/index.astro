@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import ComingSoon from '../../components/ComingSoon.astro';
+import { conference, url } from '../../config';
+---
+<Base title="Call for Abstracts" description="Call for abstracts for the 3rd Annual Cosmic Horizons Conference, May 3–5, 2027, University of Utah. Submission opens December 1, 2026.">
+  <PageHead eyebrow="Speakers & abstracts" title="Call for Abstracts" intro="Share your work at the intersection of artificial intelligence and astronomy." />
+  <section class="section">
+    <div class="wrap split">
+      <div class="prose">
+        <h2>Present at Cosmic Horizons 2027</h2>
+        <p class="lede">
+          We invite researchers who are actively developing and applying AI/ML methods in astronomy to submit abstracts for
+          presentation at the {conference.edition} {conference.name}, {conference.dates}, at the {conference.venue} in Salt Lake City.
+        </p>
+        <h2>How to submit</h2>
+        {conference.abstractSubmissionUrl ? (
+          <p><a class="btn btn-primary" href={conference.abstractSubmissionUrl}>Submit an abstract</a></p>
+        ) : (
+          <ComingSoon title="Submission opens December 1, 2026">
+            The submission link and abstract guidelines will be posted on this page when submission opens.
+          </ComingSoon>
+        )}
+        <h2>Topics</h2>
+        <ComingSoon>
+          Conference topics and session themes will be announced soon.
+        </ComingSoon>
+        <h2>Presentation formats &amp; guidelines</h2>
+        <ComingSoon>
+          Details on presentation formats, abstract length and the review process will be shared soon.
+        </ComingSoon>
+      </div>
+      <aside class="card" aria-label="Abstract deadlines">
+        <h3>Abstract deadlines</h3>
+        <dl class="facts">
+          <div><dt>Submission opens</dt><dd>December 1, 2026</dd></div>
+          <div><dt>Review begins</dt><dd>January 15, 2027</dd></div>
+          <div><dt>Submission closes</dt><dd>February 1, 2027</dd></div>
+          <div><dt>Decisions announced</dt><dd>March 1, 2027</dd></div>
+        </dl>
+        <p style="margin:20px 0 0"><a href={url('dates/')}>All important dates →</a></p>
+      </aside>
+    </div>
+  </section>
+</Base>

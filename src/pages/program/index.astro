@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import ComingSoon from '../../components/ComingSoon.astro';
+import { conference } from '../../config';
+---
+<Base title="Program">
+  <PageHead eyebrow="Program" title="Conference Program" intro={`${conference.datesLong} · ${conference.venue}`} />
+  <section class="section">
+    <div class="wrap prose">
+      <p class="lede">
+        The conference spans three days of invited talks, contributed sessions and discussion, including updates on the
+        Institute’s progress and a conversation about how CosmicAI can best serve the community.
+      </p>
+      <ComingSoon>
+        The detailed program will be released after abstract review. Accepted abstracts will be announced on March 1, 2027.
+      </ComingSoon>
+    </div>
+  </section>
+</Base>

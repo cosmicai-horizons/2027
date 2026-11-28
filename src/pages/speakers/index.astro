@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import ComingSoon from '../../components/ComingSoon.astro';
+import People from '../../components/People.astro';
+import { invitedSpeakers } from '../../config';
+---
+<Base title="Invited Speakers">
+  <PageHead eyebrow="Program" title="Invited Speakers" intro="Researchers from astronomy, AI and industry share recent advances and perspectives." />
+  <section class="section">
+    <div class="wrap">
+      {invitedSpeakers.length ? <People people={invitedSpeakers} /> : (
+        <ComingSoon>Invited speakers will be announced here soon.</ComingSoon>
+      )}
+    </div>
+  </section>
+</Base>

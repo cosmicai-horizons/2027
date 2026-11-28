@@ -1,0 +1,19 @@
+---
+import { keyDates } from '../config';
+interface Props { horizontal?: boolean }
+const { horizontal = false } = Astro.props;
+// "Past" is computed at build time; the site rebuilds on every edit.
+const today = new Date().toISOString().slice(0, 10);
+---
+<ol class:list={['timeline', { horizontal }]}>
+  {keyDates.map((d) => {
+    const past = d.iso < today && !d.highlight;
+    return (
+      <li class:list={{ past, highlight: d.highlight }}>
+        <time datetime={d.iso}>{d.label}</time>
+        <span class="t-title">{d.title}</span>
+        {d.note && <span class="t-note">{d.note}</span>}
+      </li>
+    );
+  })}
+</ol>

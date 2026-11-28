@@ -1,0 +1,119 @@
+---
+import Base from '../layouts/Base.astro';
+import Timeline from '../components/Timeline.astro';
+import { conference, pastEditions, url } from '../config';
+
+const sections = [
+  { href: 'call-for-abstracts/', title: 'Call for Abstracts', text: 'Present your work on AI/ML methods in astronomy. Submission opens December 1, 2026.', status: 'Opens Dec 1', live: true },
+  { href: 'speakers/', title: 'Invited Speakers', text: 'Leaders across astronomy, AI and industry. Speaker announcements coming soon.', status: 'Coming soon' },
+  { href: 'program/', title: 'Program', text: 'Three days of invited talks, contributed sessions and discussion.', status: 'Coming soon' },
+  { href: 'registration/', title: 'Registration', text: 'Registration opens January 20, 2027. Fees and details coming soon.', status: 'Opens Jan 20' },
+  { href: 'venue/', title: 'Venue & Travel', text: 'University of Utah, Salt Lake City. Hotel and travel information coming soon.', status: 'Coming soon' },
+  { href: 'organizers/', title: 'Organizers', text: 'Scientific and local organizing committees, and how to reach us.', status: 'Contact' },
+];
+---
+<Base>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">{conference.edition} · {conference.hostShort}</p>
+      <h1>{conference.name}</h1>
+      <p class="tagline">{conference.tagline}</p>
+      <ul class="hero-meta">
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M3 10h18M8 3v4M16 3v4" /></svg>
+          {conference.dates}
+        </li>
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></svg>
+          {conference.venue}, {conference.city}
+        </li>
+      </ul>
+      <div class="btns">
+        <a class="btn btn-primary" href={url('call-for-abstracts/')}>Call for Abstracts</a>
+        <a class="btn btn-ghost" href={url('dates/')}>Important Dates</a>
+      </div>
+    </div>
+    <p class="hero-credit">Image: {conference.heroCredit}</p>
+  </section>
+
+  <div class="notice">
+    <div class="wrap">
+      <span><strong>Speaker &amp; abstract submission opens December 1, 2026.</strong></span>
+      <a href={url('call-for-abstracts/')}>Read the call for abstracts →</a>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="prose">
+        <p class="eyebrow">About the conference</p>
+        <h2>Bringing together researchers developing and applying AI in astronomy</h2>
+        <p class="lede">
+          The recent revolution in AI is fundamentally changing how astronomers observe, explore, analyze, and model astronomical
+          data. The Cosmic Horizons Conference aims to bring together researchers who are actively developing and applying
+          AI/ML methods in astronomy.
+        </p>
+        <p>
+          Building on the success of last year’s conference, which included eight invited talks and over 50 sub-session
+          presentations presented to 150+ attendees and fostered interdisciplinary dialogue across artificial intelligence,
+          machine learning, and astronomy, the upcoming conference will continue to center the needs and ideas of the
+          scientific community as well as provide updates on the Institute’s progress and the opportunity to discuss how
+          CosmicAI may best serve the community.
+        </p>
+        <p>
+          The conference is organized by the <a href={conference.hostUrl}>{conference.host}</a>.
+        </p>
+      </div>
+      <aside class="card" aria-label="At a glance">
+        <h3>At a glance</h3>
+        <dl class="facts">
+          <div><dt>When</dt><dd>{conference.datesLong}</dd></div>
+          <div><dt>Where</dt><dd>{conference.venue}<br />{conference.city}</dd></div>
+          <div><dt>Abstracts</dt><dd>Open December 1, 2026 – February 1, 2027</dd></div>
+          <div><dt>Registration</dt><dd>Opens January 20, 2027</dd></div>
+          <div><dt>Contact</dt><dd><a href={`mailto:${conference.contactEmail}`}>{conference.contactEmail}</a></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="dates-h">
+    <div class="wrap">
+      <p class="eyebrow">Key dates</p>
+      <h2 id="dates-h">Important dates</h2>
+      <div style="margin-top:32px"><Timeline horizontal /></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="explore-h">
+    <div class="wrap">
+      <p class="eyebrow">Plan your visit</p>
+      <h2 id="explore-h">Conference information</h2>
+      <div class="grid" style="margin-top:28px">
+        {sections.map((s) => (
+          <a class="link-card" href={url(s.href)}>
+            <span class:list={['tag', { 'tag-live': s.live }]}>{s.status}</span>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+            <span class="more">Learn more →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt section-tight" aria-labelledby="past-h">
+    <div class="wrap">
+      <p class="eyebrow">Previous editions</p>
+      <h2 id="past-h">Past Cosmic Horizons conferences</h2>
+      <ul class="people" style="margin-top:20px">
+        {pastEditions.map((e) => (
+          <li>
+            <span class="p-name"><a href={e.url}>{e.year} · {e.title}</a></span>
+            <span class="p-aff">{e.place}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

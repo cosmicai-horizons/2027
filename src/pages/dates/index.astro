@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Timeline from '../../components/Timeline.astro';
+import { conference } from '../../config';
+---
+<Base title="Important Dates">
+  <PageHead eyebrow="Plan ahead" title="Important Dates" intro={`Key deadlines for the ${conference.edition} ${conference.name}.`} />
+  <section class="section">
+    <div class="wrap" style="max-width:760px">
+      <Timeline />
+      <p style="margin-top:40px;color:var(--ink-soft)">Additional dates (early-bird registration and hotel deadlines) will be announced soon.</p>
+    </div>
+  </section>
+</Base>

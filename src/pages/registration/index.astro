@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import ComingSoon from '../../components/ComingSoon.astro';
+import { conference } from '../../config';
+---
+<Base title="Registration">
+  <PageHead eyebrow="Attend" title="Registration" intro="Registration opens January 20, 2027." />
+  <section class="section">
+    <div class="wrap prose">
+      {conference.registrationUrl ? (
+        <p><a class="btn btn-primary" href={conference.registrationUrl}>Register now</a></p>
+      ) : (
+        <ComingSoon title="Registration opens January 20, 2027">
+          The registration link will be posted on this page when registration opens.
+        </ComingSoon>
+      )}
+      <h2>Fees &amp; what’s included</h2>
+      <ComingSoon>
+        Registration fees (including student rates), deadlines and what the registration includes will be announced soon.
+      </ComingSoon>
+    </div>
+  </section>
+</Base>

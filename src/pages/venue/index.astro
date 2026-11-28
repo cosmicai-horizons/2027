@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import ComingSoon from '../../components/ComingSoon.astro';
+import { conference } from '../../config';
+---
+<Base title="Venue & Travel">
+  <PageHead eyebrow="Getting there" title="Venue & Travel" intro={`${conference.venue}, ${conference.city}`} />
+  <section class="section">
+    <div class="wrap split">
+      <div class="prose">
+        <h2>Venue</h2>
+        <p class="lede">The conference will take place at the <a href="https://www.utah.edu/">University of Utah</a> in Salt Lake City, Utah.</p>
+        <ComingSoon>The conference building, address and campus map will be posted soon.</ComingSoon>
+        <h2>Accommodation</h2>
+        <ComingSoon>Information on recommended hotels and any discounted room block will be shared soon.</ComingSoon>
+        <h2>Travel</h2>
+        <p>The nearest airport is Salt Lake City International Airport (SLC).</p>
+        <ComingSoon>Directions to campus, local transportation and parking information will be shared soon.</ComingSoon>
+      </div>
+      <aside class="card" aria-label="Venue summary">
+        <h3>At a glance</h3>
+        <dl class="facts">
+          <div><dt>Dates</dt><dd>{conference.datesLong}</dd></div>
+          <div><dt>Location</dt><dd>{conference.venue}<br />{conference.city}</dd></div>
+          <div><dt>Nearest airport</dt><dd>Salt Lake City International (SLC)</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+</Base>

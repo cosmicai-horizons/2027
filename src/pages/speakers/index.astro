@@ -2,16 +2,32 @@
 import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import ComingSoon from '../../components/ComingSoon.astro';
-import People from '../../components/People.astro';
-import { invitedSpeakers } from '../../config';
+import { invitedSpeakers, url } from '../../config';
 ---
 <Base title="Invited Speakers">
   <PageHead eyebrow="Program" title="Invited Speakers" intro="Researchers from astronomy, AI and industry share recent advances and perspectives." />
   <section class="section">
     <div class="wrap">
-      {invitedSpeakers.length ? <People people={invitedSpeakers} /> : (
-        <ComingSoon>Invited speakers will be announced here soon.</ComingSoon>
+      {invitedSpeakers.length > 0 && (
+        <ul class="speakers">
+          {invitedSpeakers.map((s) => (
+            <li class="speaker">
+              <a class="speaker-photo" href={s.url} target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                <img src={url(s.photo)} alt="" width="160" height="160" loading="lazy" />
+              </a>
+              <div>
+                <h2 class="speaker-name"><a href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a></h2>
+                <p class="speaker-aff">{s.affiliation}</p>
+                <p class="speaker-bio">{s.bio}</p>
+                <a class="speaker-link" href={s.url} target="_blank" rel="noopener noreferrer">Personal website ↗</a>
+              </div>
+            </li>
+          ))}
+        </ul>
       )}
+      <ComingSoon title="More speakers to be announced">
+        Additional invited speakers will be announced here soon.
+      </ComingSoon>
     </div>
   </section>
 </Base>

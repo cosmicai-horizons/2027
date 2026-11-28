@@ -8,22 +8,24 @@ import { conference, scientificCommittee, localCommittee } from '../../config';
 <Base title="Organizers & Contact">
   <PageHead eyebrow="People" title="Organizers & Contact" intro={`The ${conference.name} is organized by the ${conference.host}.`} />
   <section class="section">
-    <div class="wrap split">
+    <div class="wrap">
+      <h2>Scientific Organizing Committee</h2>
+      {scientificCommittee.length ? <div class="people-wide"><People people={scientificCommittee} /></div> : (
+        <ComingSoon>Members of the Scientific Organizing Committee will be listed here soon.</ComingSoon>
+      )}
+      <h2 style="margin-top:1.4em">Local Organizing Committee</h2>
+      {localCommittee.length ? <div class="people-wide"><People people={localCommittee} /></div> : (
+        <ComingSoon>Members of the Local Organizing Committee will be listed here soon.</ComingSoon>
+      )}
+    </div>
+  </section>
+  <section class="section section-alt section-tight" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact-row">
       <div>
-        <h2>Scientific Organizing Committee</h2>
-        {scientificCommittee.length ? <People people={scientificCommittee} /> : (
-          <ComingSoon>Members of the Scientific Organizing Committee will be listed here soon.</ComingSoon>
-        )}
-        <h2 style="margin-top:1.2em">Local Organizing Committee</h2>
-        {localCommittee.length ? <People people={localCommittee} /> : (
-          <ComingSoon>Members of the Local Organizing Committee will be listed here soon.</ComingSoon>
-        )}
+        <h2 id="contact-h">Contact us</h2>
+        <p style="margin:0">For questions about the conference, or to report a problem with this website, please email us.</p>
       </div>
-      <aside class="card" id="contact" aria-label="Contact">
-        <h3>Contact us</h3>
-        <p>For questions about the conference, or to report a problem with this website, please email:</p>
-        <p><a class="btn btn-outline" href={`mailto:${conference.contactEmail}`}>{conference.contactEmail}</a></p>
-      </aside>
+      <a class="btn btn-outline" href={`mailto:${conference.contactEmail}`}>{conference.contactEmail}</a>
     </div>
   </section>
 </Base>

@@ -254,3 +254,17 @@ Decided changes to the live site. Fixes 1–4 implemented and published on 2026-
 - Free Google Maps embed (`https://www.google.com/maps?q=…&output=embed`): no API key, no account, no cost.
 - Pin on **Presidents Circle, University of Utah** (the center of main campus. A plain "University of Utah" search pins a downtown U of U building instead). Once the conference building is chosen, change the search text in `src/config.ts` to the building's name or address and the pin moves there.
 - Placed in the Venue section, full width, rounded corners matching the site; loads only when scrolled into view; "Open in Google Maps" link under it for directions.
+
+### Content update (2026-11-28, published)
+
+| # | Change | Status |
+|---|---|---|
+| 5 | Scientific Organizing Committee: Jeff Phillips, El Kindi Rezig, Ziad Al-Halah, Kyle Dawson (Utah), Marina Arnaudova (NOIRLab), Ilse Cleeves (UVA), Alex Garcia (CfA) | ✅ done |
+| 6 | Local Organizing Committee: Jeff Phillips, El Kindi Rezig, Ziad Al-Halah, Kyle Dawson (all University of Utah). Simon Gonzalez removed | ✅ done |
+| 7 | Venue: John and Marcia Price Computing and Engineering Building, 75 S Central Campus Dr (map pin moved there) | ✅ done |
+| 8 | Invited speakers with photo, affiliation, short bio and website: Francisco Villaescusa-Navarro, Kate Storey-Fisher, Mikhail Yurochkin | ✅ done |
+| 9 | Past editions: added 2025 (1st Annual, UT Austin, May 6–8, 2025, https://sites.utexas.edu/cosmic-horizons/) | ✅ done |
+| 10 | Organizers page re-laid out: committees as full-width grids, contact band below | ✅ done |
+
+❓ To confirm: the affiliations of Rezig, Al-Halah and Dawson (assumed University of Utah); whether to mark a SOC/LOC chair.
+Speaker bios are summarized from each speaker's own website. Photos are from those sites (originals in `assets/original/speakers/`).

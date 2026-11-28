@@ -254,6 +254,24 @@ p { margin: 0 0 1.1em; }
 .people .p-name { display: block; font-family: var(--font-head); font-size: 1.3rem; font-weight: 600; color: var(--deep); line-height: 1.2; }
 .people .p-aff { display: block; color: var(--ink-soft); font-size: 0.95rem; }
 
+/* ---------- Speakers ---------- */
+.speakers { list-style: none; margin: 0 0 40px; padding: 0; display: grid; gap: 24px; }
+.speaker {
+  display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 32px; align-items: start;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); padding: 28px;
+}
+.speaker-photo img { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 4px solid var(--sand); }
+.speaker-name { font-size: 1.75rem; margin: 0 0 0.15em; }
+.speaker-name a { color: var(--deep); text-decoration: none; }
+.speaker-name a:hover { color: var(--accent-strong); }
+.speaker-aff { color: var(--accent-strong); font-size: 0.98rem; margin: 0 0 0.8em; }
+.speaker-bio { margin: 0 0 0.9em; max-width: 75ch; }
+.speaker-link { font-size: 0.95rem; }
+@media (max-width: 640px) {
+  .speaker { grid-template-columns: 1fr; gap: 18px; padding: 22px; text-align: left; }
+  .speaker-photo img { width: 120px; height: 120px; }
+}
+
 /* ---------- Footer ---------- */
 .partners { padding: 56px 0 48px; border-top: 1px solid var(--line); }
 .partner-row + .partner-row { margin-top: 40px; padding-top: 36px; border-top: 1px solid var(--paper); }
@@ -282,3 +300,8 @@ p { margin: 0 0 1.1em; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .site-footer .fine { grid-column: 1 / -1; border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 20px; font-size: 0.82rem; color: #9aa4a2; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
 .site-footer p { margin: 0 0 0.6em; }
+
+/* ---------- Organizers ---------- */
+.people-wide .people { grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); }
+.contact-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; }
+.contact-row h2 { margin-bottom: 0.3em; }

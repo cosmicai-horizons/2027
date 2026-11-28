@@ -12,6 +12,9 @@ export const conference = {
   dates: 'May 3–5, 2027',
   datesLong: 'Monday, May 3 – Wednesday, May 5, 2027',
   venue: 'University of Utah',
+  building: 'Price Computing and Engineering Building',
+  buildingFull: 'John and Marcia Price Computing and Engineering Building',
+  address: '75 S Central Campus Dr, Salt Lake City, UT 84112',
   city: 'Salt Lake City, Utah',
   host: 'NSF-Simons AI Institute for Cosmic Origins (CosmicAI)',
   hostShort: 'CosmicAI',
@@ -24,7 +27,7 @@ export const conference = {
   registrationUrl: '',
   heroCredit: 'W. M. Keck Observatory / Adam Makarenko',
   // Location pinned on the Venue page map. Change to the building name/address once chosen.
-  mapQuery: 'Presidents Circle, University of Utah, Salt Lake City, UT',
+  mapQuery: 'John and Marcia Price Computing and Engineering Building, 75 S Central Campus Dr, Salt Lake City, UT 84112',
 };
 
 // Dates shown to participants. `iso` is used for sorting and for
@@ -41,14 +44,49 @@ export const keyDates: { iso: string; label: string; title: string; note?: strin
 export type Person = { name: string; affiliation: string; role?: string };
 
 // Leave a list empty to show "More details coming soon".
-export const scientificCommittee: Person[] = [];
+export const scientificCommittee: Person[] = [
+  { name: 'Jeff Phillips', affiliation: 'University of Utah' },
+  { name: 'El Kindi Rezig', affiliation: 'University of Utah' },
+  { name: 'Ziad Al-Halah', affiliation: 'University of Utah' },
+  { name: 'Kyle Dawson', affiliation: 'University of Utah' },
+  { name: 'Marina Arnaudova', affiliation: 'NSF NOIRLab' },
+  { name: 'Ilse Cleeves', affiliation: 'University of Virginia' },
+  { name: 'Alex Garcia', affiliation: 'Harvard-Smithsonian Center for Astrophysics' },
+];
 
 export const localCommittee: Person[] = [
   { name: 'Jeff Phillips', affiliation: 'University of Utah' },
-  { name: 'Simon Gonzalez', affiliation: 'University of Utah' },
+  { name: 'El Kindi Rezig', affiliation: 'University of Utah' },
+  { name: 'Ziad Al-Halah', affiliation: 'University of Utah' },
+  { name: 'Kyle Dawson', affiliation: 'University of Utah' },
 ];
 
-export const invitedSpeakers: Person[] = [];
+export type Speaker = { name: string; affiliation: string; url: string; photo: string; bio: string };
+
+// Confirmed invited speakers. Photos live in public/images/speakers/ (400×400 squares).
+export const invitedSpeakers: Speaker[] = [
+  {
+    name: 'Francisco Villaescusa-Navarro',
+    affiliation: 'Center for Computational Astrophysics, Flatiron Institute',
+    url: 'https://franciscovillaescusa.github.io/',
+    photo: 'images/speakers/villaescusa.jpg',
+    bio: 'Cosmologist working at the intersection of numerical simulations and artificial intelligence. He is the main architect of the Quijote simulations, co-leads the CAMELS project, is part of the founding team of DREAMS, and is developing AI agents designed to act as research partners across scientific disciplines.',
+  },
+  {
+    name: 'Kate Storey-Fisher',
+    affiliation: 'Kavli Institute for Particle Astrophysics and Cosmology (KIPAC), Stanford University',
+    url: 'https://kstoreyf.github.io/',
+    photo: 'images/speakers/storey-fisher.jpg',
+    bio: 'Kavli Fellow studying the large-scale structure of the universe. She develops data-science and statistical methods to constrain cosmological parameters and understand the galaxy–halo connection; her work includes the Quaia quasar catalog, built from Gaia and WISE data.',
+  },
+  {
+    name: 'Mikhail Yurochkin',
+    affiliation: 'Institute of Foundation Models, MBZUAI',
+    url: 'https://moonfolk.github.io',
+    photo: 'images/speakers/yurochkin.jpg',
+    bio: 'Staff AI Scientist and LLM Data Team lead at the MBZUAI Institute of Foundation Models (Silicon Valley Lab). He works on large language models (pre- and post-training, data quality, reasoning, evaluation, routing and efficient inference) and previously led the Statistical LLM group at the MIT-IBM Watson AI Lab.',
+  },
+];
 
 // `h` = display height in px, tuned so logos look balanced next to each other.
 export type Logo = { name: string; logo: string; url: string; h: number };
@@ -85,12 +123,19 @@ export const partnerGroups: { label: string; logos: Logo[] }[] = [
   },
 ];
 
+// Newest first.
 export const pastEditions = [
   {
     year: '2026',
     title: '2nd Annual Cosmic Horizons Conference',
     place: 'Hosted by NSF NRAO · Charlottesville, Virginia · July 14–16, 2026',
     url: 'https://science.nrao.edu/science/meetings/2026/cosmic-horizons-conference-2026/',
+  },
+  {
+    year: '2025',
+    title: '1st Annual Cosmic Horizons Conference',
+    place: 'Hosted by UT Austin · Avaya Auditorium, Austin, Texas · May 6–8, 2025',
+    url: 'https://sites.utexas.edu/cosmic-horizons/',
   },
 ];
 

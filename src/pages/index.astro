@@ -5,10 +5,10 @@ import { conference, pastEditions, url } from '../config';
 
 const sections = [
   { href: 'call-for-abstracts/', title: 'Call for Abstracts', text: 'Present your work on AI/ML methods in astronomy. Submission opens December 1, 2026.', status: 'Opens Dec 1', live: true },
-  { href: 'speakers/', title: 'Invited Speakers', text: 'Leaders across astronomy, AI and industry. Speaker announcements coming soon.', status: 'Coming soon' },
+  { href: 'speakers/', title: 'Invited Speakers', text: 'Francisco Villaescusa-Navarro, Kate Storey-Fisher, Mikhail Yurochkin, and more to be announced.', status: 'Announced', live: true },
   { href: 'program/', title: 'Program', text: 'Three days of invited talks, contributed sessions and discussion.', status: 'Coming soon' },
   { href: 'registration/', title: 'Registration', text: 'Registration opens January 20, 2027. Fees and details coming soon.', status: 'Opens Jan 20' },
-  { href: 'venue/', title: 'Venue & Travel', text: 'University of Utah, Salt Lake City. Hotel and travel information coming soon.', status: 'Coming soon' },
+  { href: 'venue/', title: 'Venue & Travel', text: 'Price Computing and Engineering Building, University of Utah. Hotel and travel information coming soon.', status: 'Venue set', live: true },
   { href: 'organizers/', title: 'Organizers', text: 'Scientific and local organizing committees, and how to reach us.', status: 'Contact' },
 ];
 ---
@@ -68,7 +68,7 @@ const sections = [
         <h3>Key Details</h3>
         <dl class="facts">
           <div><dt>When</dt><dd>{conference.datesLong}</dd></div>
-          <div><dt>Where</dt><dd>{conference.venue}<br />{conference.city}</dd></div>
+          <div><dt>Where</dt><dd>{conference.building}<br />{conference.venue}, {conference.city}</dd></div>
           <div><dt>Abstracts</dt><dd>Open December 1, 2026 – February 1, 2027</dd></div>
           <div><dt>Registration</dt><dd>Opens January 20, 2027</dd></div>
           <div><dt>Contact</dt><dd><a href={`mailto:${conference.contactEmail}`}>{conference.contactEmail}</a></dd></div>

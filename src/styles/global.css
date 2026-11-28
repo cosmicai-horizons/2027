@@ -252,6 +252,8 @@ p { margin: 0 0 1.1em; }
 .people { list-style: none; margin: 0 0 1.4em; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
 .people li { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; background: var(--white); }
 .people .p-name { display: block; font-family: var(--font-head); font-size: 1.3rem; font-weight: 600; color: var(--deep); line-height: 1.2; }
+.people .p-name a { color: var(--deep); text-decoration-color: var(--accent); }
+.people .p-name a:hover { color: var(--accent-strong); }
 .people .p-aff { display: block; color: var(--ink-soft); font-size: 0.95rem; }
 
 /* ---------- Speakers ---------- */

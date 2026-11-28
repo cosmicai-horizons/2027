@@ -267,4 +267,8 @@ Decided changes to the live site. Fixes 1–4 implemented and published on 2026-
 | 10 | Organizers page re-laid out: committees as full-width grids, contact band below | ✅ done |
 
 Affiliations of Rezig, Al-Halah and Dawson confirmed as University of Utah. ❓ Still open: whether to mark a SOC/LOC chair.
-Speaker bios are summarized from each speaker's own website. Photos are from those sites (originals in `assets/original/speakers/`).
+| 11 | Speaker bios replaced with the organizer-provided versions, adjusted to match each speaker's own website wording (Denario: "one of the primary developers"; Quaia: as described on Kate Storey-Fisher's site) | ✅ done |
+| 12 | Organizer names link to their websites (open in new tab). Marina Arnaudova has no link yet (no website found) | ✅ done |
+
+Rule for bios: when in doubt, use the wording on the person's own website.
+Speaker bios are based on each speaker's own website. Photos are from those sites (originals in `assets/original/speakers/`).

@@ -41,24 +41,24 @@ export const keyDates: { iso: string; label: string; title: string; note?: strin
   { iso: '2027-05-03', label: 'May 3–5, 2027', title: 'Cosmic Horizons Conference', note: 'University of Utah, Salt Lake City', highlight: true },
 ];
 
-export type Person = { name: string; affiliation: string; role?: string };
+export type Person = { name: string; affiliation: string; role?: string; url?: string };
 
 // Leave a list empty to show "More details coming soon".
 export const scientificCommittee: Person[] = [
-  { name: 'Jeff Phillips', affiliation: 'University of Utah' },
-  { name: 'El Kindi Rezig', affiliation: 'University of Utah' },
-  { name: 'Ziad Al-Halah', affiliation: 'University of Utah' },
-  { name: 'Kyle Dawson', affiliation: 'University of Utah' },
+  { name: 'Jeff Phillips', affiliation: 'University of Utah', url: 'https://users.cs.utah.edu/~jeffp/' },
+  { name: 'El Kindi Rezig', affiliation: 'University of Utah', url: 'https://elkindi.github.io' },
+  { name: 'Ziad Al-Halah', affiliation: 'University of Utah', url: 'https://users.cs.utah.edu/~ziad/' },
+  { name: 'Kyle Dawson', affiliation: 'University of Utah', url: 'https://www.astro.utah.edu/~kdawson/' },
   { name: 'Marina Arnaudova', affiliation: 'NSF NOIRLab' },
-  { name: 'Ilse Cleeves', affiliation: 'University of Virginia' },
-  { name: 'Alex Garcia', affiliation: 'Harvard-Smithsonian Center for Astrophysics' },
+  { name: 'Ilse Cleeves', affiliation: 'University of Virginia', url: 'https://sites.google.com/view/cleevesgroup/about-us' },
+  { name: 'Alex Garcia', affiliation: 'Harvard-Smithsonian Center for Astrophysics', url: 'https://alexgarcia623.github.io/' },
 ];
 
 export const localCommittee: Person[] = [
-  { name: 'Jeff Phillips', affiliation: 'University of Utah' },
-  { name: 'El Kindi Rezig', affiliation: 'University of Utah' },
-  { name: 'Ziad Al-Halah', affiliation: 'University of Utah' },
-  { name: 'Kyle Dawson', affiliation: 'University of Utah' },
+  { name: 'Jeff Phillips', affiliation: 'University of Utah', url: 'https://users.cs.utah.edu/~jeffp/' },
+  { name: 'El Kindi Rezig', affiliation: 'University of Utah', url: 'https://elkindi.github.io' },
+  { name: 'Ziad Al-Halah', affiliation: 'University of Utah', url: 'https://users.cs.utah.edu/~ziad/' },
+  { name: 'Kyle Dawson', affiliation: 'University of Utah', url: 'https://www.astro.utah.edu/~kdawson/' },
 ];
 
 export type Speaker = { name: string; affiliation: string; url: string; photo: string; bio: string };
@@ -67,24 +67,24 @@ export type Speaker = { name: string; affiliation: string; url: string; photo: s
 export const invitedSpeakers: Speaker[] = [
   {
     name: 'Francisco Villaescusa-Navarro',
-    affiliation: 'Center for Computational Astrophysics, Flatiron Institute',
+    affiliation: 'Center for Computational Astrophysics, Flatiron Institute · Princeton University',
     url: 'https://franciscovillaescusa.github.io/',
     photo: 'images/speakers/villaescusa.jpg',
-    bio: 'Cosmologist working at the intersection of numerical simulations and artificial intelligence. He is the main architect of the Quijote simulations, co-leads the CAMELS project, is part of the founding team of DREAMS, and is developing AI agents designed to act as research partners across scientific disciplines.',
+    bio: 'Francisco Villaescusa-Navarro is a Research Scientist at the Flatiron Institute and a Visiting Research Scholar at Princeton University. His research combines cosmological simulations and machine learning to extract fundamental physics from astronomical observations. He is the main architect of the Quijote simulations, co-leads CAMELS, and is a founding team member of DREAMS. He is also one of the primary developers of Denario, a multi-agent AI system for scientific discovery.',
   },
   {
     name: 'Kate Storey-Fisher',
     affiliation: 'Kavli Institute for Particle Astrophysics and Cosmology (KIPAC), Stanford University',
     url: 'https://kstoreyf.github.io/',
     photo: 'images/speakers/storey-fisher.jpg',
-    bio: 'Kavli Fellow studying the large-scale structure of the universe. She develops data-science and statistical methods to constrain cosmological parameters and understand the galaxy–halo connection; her work includes the Quaia quasar catalog, built from Gaia and WISE data.',
+    bio: 'Kate Storey-Fisher is a Kavli Fellow at the Kavli Institute for Particle Astrophysics and Cosmology (KIPAC) at Stanford University. She studies the large-scale structure of the universe, applying data science and statistics to astrophysical problems. Her work spans simulation-based inference, emulation of clustering statistics, and the development of new methods to constrain cosmological parameters. She and her collaborators constructed Quaia, a quasar catalog for large-scale structure cosmology built by combining Gaia quasar candidates with WISE data.',
   },
   {
     name: 'Mikhail Yurochkin',
-    affiliation: 'Institute of Foundation Models, MBZUAI',
+    affiliation: 'Institute of Foundation Models, MBZUAI (Silicon Valley Lab)',
     url: 'https://moonfolk.github.io',
     photo: 'images/speakers/yurochkin.jpg',
-    bio: 'Staff AI Scientist and LLM Data Team lead at the MBZUAI Institute of Foundation Models (Silicon Valley Lab). He works on large language models (pre- and post-training, data quality, reasoning, evaluation, routing and efficient inference) and previously led the Statistical LLM group at the MIT-IBM Watson AI Lab.',
+    bio: 'Mikhail Yurochkin is a Staff AI Scientist and leads the LLM Data Team at the MBZUAI Institute of Foundation Models. His research develops statistical and machine learning approaches to improve the training, evaluation, reasoning, and efficiency of large language models. His contributions include tinyBenchmarks, model routing, and model fusion. Previously, he led the Statistical Large Language Modeling group at the MIT-IBM Watson AI Lab. He holds a PhD in Statistics from the University of Michigan.',
   },
 ];
 

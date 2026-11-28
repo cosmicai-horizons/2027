@@ -6,7 +6,10 @@ const { people } = Astro.props;
 <ul class="people">
   {people.map((p) => (
     <li>
-      <span class="p-name">{p.name}{p.role && <span class="tag" style="margin-left:8px;vertical-align:middle">{p.role}</span>}</span>
+      <span class="p-name">
+        {p.url ? <a href={p.url} target="_blank" rel="noopener noreferrer">{p.name}</a> : p.name}
+        {p.role && <span class="tag" style="margin-left:8px;vertical-align:middle">{p.role}</span>}
+      </span>
       <span class="p-aff">{p.affiliation}</span>
     </li>
   ))}

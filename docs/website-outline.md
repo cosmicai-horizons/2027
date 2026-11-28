@@ -266,5 +266,5 @@ Decided changes to the live site. Fixes 1–4 implemented and published on 2026-
 | 9 | Past editions: added 2025 (1st Annual, UT Austin, May 6–8, 2025, https://sites.utexas.edu/cosmic-horizons/) | ✅ done |
 | 10 | Organizers page re-laid out: committees as full-width grids, contact band below | ✅ done |
 
-❓ To confirm: the affiliations of Rezig, Al-Halah and Dawson (assumed University of Utah); whether to mark a SOC/LOC chair.
+Affiliations of Rezig, Al-Halah and Dawson confirmed as University of Utah. ❓ Still open: whether to mark a SOC/LOC chair.
 Speaker bios are summarized from each speaker's own website. Photos are from those sites (originals in `assets/original/speakers/`).

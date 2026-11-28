@@ -59,6 +59,7 @@ export const localCommittee: Person[] = [
   { name: 'El Kindi Rezig', affiliation: 'University of Utah', url: 'https://elkindi.github.io' },
   { name: 'Ziad Al-Halah', affiliation: 'University of Utah', url: 'https://users.cs.utah.edu/~ziad/' },
   { name: 'Kyle Dawson', affiliation: 'University of Utah', url: 'https://www.astro.utah.edu/~kdawson/' },
+  { name: 'Simon Gonzalez', affiliation: 'University of Utah', url: 'https://simonpedrogonzalez.github.io/' },
 ];
 
 export type Speaker = { name: string; affiliation: string; url: string; photo: string; bio: string };

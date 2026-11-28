@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { conference, nav, partners, url } from '../config';
+import { conference, nav, partnerGroups, url } from '../config';
 
 interface Props {
   title?: string;
@@ -44,7 +44,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <header class="site-header">
       <div class="wrap">
         <a class="brand" href={base} aria-label={`${conference.shortName} home`}>
-          <img src={url('images/logos/cosmicai.png')} alt="CosmicAI" width="99" height="44" />
+          <img src={url('images/logos/cosmicai.png')} alt="CosmicAI" width="95" height="44" />
           <span>Cosmic Horizons<small>{conference.dates} · Salt Lake City</small></span>
         </a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -65,14 +65,18 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       <slot />
     </main>
 
-    <section class="partners" aria-labelledby="partners-h">
+    <section class="partners" aria-label="Organizers, funders and partners">
       <div class="wrap">
-        <h2 id="partners-h">Organized by CosmicAI, with support from</h2>
-        <ul>
-          {partners.map((p) => (
-            <li><a href={p.url} rel="noopener"><img src={url(p.logo)} alt={p.name} /></a></li>
-          ))}
-        </ul>
+        {partnerGroups.map((g) => (
+          <div class="partner-row">
+            <h2>{g.label}</h2>
+            <ul>
+              {g.logos.map((p) => (
+                <li><a href={p.url} rel="noopener" title={p.name}><img src={url(p.logo)} alt={p.name} style={`--h:${p.h}px`} /></a></li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
     </section>
 

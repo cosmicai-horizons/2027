@@ -11,6 +11,16 @@ import { conference } from '../../config';
       <div class="prose">
         <h2>Venue</h2>
         <p class="lede">The conference will take place at the <a href="https://www.utah.edu/">University of Utah</a> in Salt Lake City, Utah.</p>
+        <div class="map">
+          <iframe
+            src={`https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1s${encodeURIComponent(conference.mapQuery)}`}
+            title={`Map: ${conference.mapQuery}`}
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p class="map-link"><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(conference.mapQuery)}`} rel="noopener">Open in Google Maps →</a></p>
         <ComingSoon>The conference building, address and campus map will be posted soon.</ComingSoon>
         <h2>Accommodation</h2>
         <ComingSoon>Information on recommended hotels and any discounted room block will be shared soon.</ComingSoon>
@@ -18,8 +28,8 @@ import { conference } from '../../config';
         <p>The nearest airport is Salt Lake City International Airport (SLC).</p>
         <ComingSoon>Directions to campus, local transportation and parking information will be shared soon.</ComingSoon>
       </div>
-      <aside class="card" aria-label="Venue summary">
-        <h3>At a glance</h3>
+      <aside class="card" aria-label="Location details">
+        <h3>Location Details</h3>
         <dl class="facts">
           <div><dt>Dates</dt><dd>{conference.datesLong}</dd></div>
           <div><dt>Location</dt><dd>{conference.venue}<br />{conference.city}</dd></div>

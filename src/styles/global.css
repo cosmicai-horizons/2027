@@ -255,10 +255,22 @@ p { margin: 0 0 1.1em; }
 .people .p-aff { display: block; color: var(--ink-soft); font-size: 0.95rem; }
 
 /* ---------- Footer ---------- */
-.partners { padding: 48px 0; border-top: 1px solid var(--line); }
-.partners h2 { font-family: var(--font-body); font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); font-weight: 400; text-align: center; margin-bottom: 24px; }
-.partners ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px 56px; }
-.partners img { height: 64px; width: auto; max-width: 220px; object-fit: contain; }
+.partners { padding: 56px 0 48px; border-top: 1px solid var(--line); }
+.partner-row + .partner-row { margin-top: 40px; padding-top: 36px; border-top: 1px solid var(--paper); }
+.partners h2 { font-family: var(--font-body); font-size: 0.76rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); font-weight: 400; text-align: center; line-height: 1.6; margin: 0 auto 22px; max-width: 60ch; }
+.partners ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px 40px; }
+.partners a { display: block; opacity: 0.92; transition: opacity 0.15s; }
+.partners a:hover { opacity: 1; }
+.partners img { width: auto; height: var(--h, 46px); max-width: 240px; object-fit: contain; }
+@media (max-width: 600px) {
+  .partners ul { gap: 20px 28px; }
+  .partners img { height: calc(var(--h, 46px) * 0.78); max-width: 170px; }
+}
+
+/* ---------- Map ---------- */
+.map { margin: 8px 0 12px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--paper); aspect-ratio: 16 / 10; }
+.map iframe { display: block; width: 100%; height: 100%; border: 0; }
+.map-link { font-size: 0.95rem; margin-bottom: 1.6em; }
 
 .site-footer { background: var(--deep); color: #c9cfcd; font-size: 0.95rem; }
 .site-footer .wrap { padding-top: 48px; padding-bottom: 40px; display: grid; gap: 32px; }

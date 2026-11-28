@@ -23,6 +23,8 @@ export const conference = {
   // Set this when registration is live.
   registrationUrl: '',
   heroCredit: 'W. M. Keck Observatory / Adam Makarenko',
+  // Location pinned on the Venue page map. Change to the building name/address once chosen.
+  mapQuery: 'Presidents Circle, University of Utah, Salt Lake City, UT',
 };
 
 // Dates shown to participants. `iso` is used for sorting and for
@@ -48,10 +50,39 @@ export const localCommittee: Person[] = [
 
 export const invitedSpeakers: Person[] = [];
 
-export const partners: { name: string; logo: string; url: string }[] = [
-  { name: 'NSF-Simons AI Institute for Cosmic Origins', logo: 'images/logos/cosmicai.png', url: 'https://cosmicai.org' },
-  { name: 'Simons Foundation', logo: 'images/logos/simons.png', url: 'https://www.simonsfoundation.org' },
-  { name: 'NSF National Radio Astronomy Observatory', logo: 'images/logos/nsf-nrao.jpg', url: 'https://public.nrao.edu' },
+// `h` = display height in px, tuned so logos look balanced next to each other.
+export type Logo = { name: string; logo: string; url: string; h: number };
+
+// Logo strip at the bottom of every page, shown as rows in this order.
+export const partnerGroups: { label: string; logos: Logo[] }[] = [
+  {
+    label: 'Organized by CosmicAI · Funded by the NSF and the Simons Foundation',
+    logos: [
+      { name: 'NSF-Simons AI Institute for Cosmic Origins (CosmicAI)', logo: 'images/logos/cosmicai.png', url: 'https://cosmicai.org', h: 72 },
+      { name: 'U.S. National Science Foundation', logo: 'images/logos/nsf.png', url: 'https://www.nsf.gov', h: 72 },
+      { name: 'Simons Foundation', logo: 'images/logos/simons.png', url: 'https://www.simonsfoundation.org', h: 52 },
+    ],
+  },
+  {
+    label: 'CosmicAI partner institutions',
+    logos: [
+      { name: 'The University of Texas at Austin', logo: 'images/logos/ut-austin.png', url: 'https://www.utexas.edu', h: 40 },
+      { name: 'University of Virginia', logo: 'images/logos/uva.png', url: 'https://www.virginia.edu', h: 58 },
+      { name: 'University of Utah', logo: 'images/logos/utah.png', url: 'https://www.utah.edu', h: 40 },
+      { name: 'NSF National Radio Astronomy Observatory', logo: 'images/logos/nrao.png', url: 'https://public.nrao.edu', h: 42 },
+      { name: 'NSF NOIRLab', logo: 'images/logos/noirlab.png', url: 'https://noirlab.edu/public/', h: 52 },
+      { name: 'University of California, Los Angeles', logo: 'images/logos/ucla.png', url: 'https://www.ucla.edu', h: 30 },
+      { name: 'New York University', logo: 'images/logos/nyu.png', url: 'https://www.nyu.edu', h: 58 },
+    ],
+  },
+  {
+    label: 'With support from',
+    logos: [
+      { name: 'UVA AI Research Initiative', logo: 'images/logos/uva-ai.png', url: 'https://www.virginia.edu', h: 30 },
+      { name: 'Next Generation Very Large Array (ngVLA)', logo: 'images/logos/ngvla.png', url: 'https://ngvla.nrao.edu', h: 54 },
+      { name: 'North American ALMA Science Center (NAASC)', logo: 'images/logos/naasc.png', url: 'https://science.nrao.edu/facilities/alma', h: 42 },
+    ],
+  },
 ];
 
 export const pastEditions = [

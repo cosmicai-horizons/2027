@@ -221,3 +221,36 @@ Still needed: University of Utah logo; a square or favicon version of the Cosmic
 - [ ] Venue building and hotel block (can come later)
 - [ ] 2025 (1st edition) details for the Past Conferences page
 - [ ] Code of Conduct: adopt one?
+
+---
+
+## Fixes
+
+Decided changes to the live site. Fixes 1–4 implemented and published on 2026-11-28.
+
+| # | Page / location | Current | Change to | Status |
+|---|---|---|---|---|
+| 1 | Home → side card heading (`src/pages/index.astro`) | "At a glance" | **Key Details** | ✅ done |
+| 2 | Venue & Travel → side card heading (`src/pages/venue/index.astro`) | "At a glance" | **Location Details** | ✅ done |
+| 3 | Footer logo strip, all pages (`src/config.ts` → `partners`, `src/layouts/Base.astro`) | One row: CosmicAI · Simons · combined NSF/NRAO logo | **Three rows** (see below) | ✅ done |
+| 4 | Venue & Travel → Venue section (`src/pages/venue/index.astro`) | Text only | **Embedded Google Map** with the University of Utah marked (see below) | ✅ done |
+
+**Fix 3: logo strip layout**
+
+| Row | Logos (in order) | Proposed row label |
+|---|---|---|
+| 1 | CosmicAI · NSF · Simons Foundation | "Organized by CosmicAI · Funded by the NSF and the Simons Foundation" |
+| 2 | UT Austin · University of Virginia · University of Utah · NSF NRAO · NSF NOIRLab · UCLA · NYU | "CosmicAI partner institutions" |
+| 3 | UVA AI Research Initiative · ngVLA · NAASC | "With support from" |
+
+- New logo files (from cosmicai.org) are saved in `assets/original/partners/`: `nsf.png`, `ut-austin.png`, `university-of-virginia.png`, `university-of-utah.png`, `nrao.png`, `noirlab.png`, `ucla.png`, `nyu.png`.
+- The **separate NSF logo** and **NRAO logo** replace the old combined `NRAO_NSF_LOGO.jpeg`.
+- Row 3 logos are the existing files: `ai_research_initiative_uva_logo_1_.jpg`, `ngvla_logo_with_name_rgb.jpg`, `NAASC_Logo.jpg`.
+- Row labels used as proposed. ❓ Still to confirm: that the row 3 organizations (2026 sponsors) are also supporting 2027.
+- Each logo has its own display height (`h` in `src/config.ts`) so they look balanced next to each other.
+
+**Fix 4: venue map**
+
+- Free Google Maps embed (`https://www.google.com/maps?q=…&output=embed`): no API key, no account, no cost.
+- Pin on **Presidents Circle, University of Utah** (the center of main campus. A plain "University of Utah" search pins a downtown U of U building instead). Once the conference building is chosen, change the search text in `src/config.ts` to the building's name or address and the pin moves there.
+- Placed in the Venue section, full width, rounded corners matching the site; loads only when scrolled into view; "Open in Google Maps" link under it for directions.

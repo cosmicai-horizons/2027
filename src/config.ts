@@ -119,6 +119,7 @@ export const partnerGroups: { label: string; logos: Logo[] }[] = [
       { name: 'UVA AI Research Initiative', logo: 'images/logos/uva-ai.png', url: 'https://www.virginia.edu', h: 30 },
       { name: 'Next Generation Very Large Array (ngVLA)', logo: 'images/logos/ngvla.png', url: 'https://ngvla.nrao.edu', h: 54 },
       { name: 'North American ALMA Science Center (NAASC)', logo: 'images/logos/naasc.png', url: 'https://science.nrao.edu/facilities/alma', h: 42 },
+      { name: 'Center for Astrophysics | Harvard & Smithsonian', logo: 'images/logos/cfa.png', url: 'https://www.cfa.harvard.edu', h: 44 },
     ],
   },
 ];

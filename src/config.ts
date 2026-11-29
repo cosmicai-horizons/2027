@@ -34,7 +34,6 @@ export const conference = {
 // marking past milestones; `label` is what people read.
 export const keyDates: { iso: string; label: string; title: string; note?: string; highlight?: boolean }[] = [
   { iso: '2026-12-01', label: 'December 1, 2026', title: 'Speaker & abstract submission opens' },
-  { iso: '2027-01-15', label: 'January 15, 2027', title: 'Abstract review begins' },
   { iso: '2027-01-20', label: 'January 20, 2027', title: 'Registration opens' },
   { iso: '2027-02-01', label: 'February 1, 2027', title: 'Abstract submission closes' },
   { iso: '2027-03-01', label: 'March 1, 2027', title: 'Accepted abstracts announced' },

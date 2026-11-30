@@ -87,6 +87,13 @@ export const invitedSpeakers: Speaker[] = [
     photo: 'images/speakers/yurochkin.jpg',
     bio: 'Mikhail Yurochkin is a Staff AI Scientist and leads the LLM Data Team at the MBZUAI Institute of Foundation Models. His research develops statistical and machine learning approaches to improve the training, evaluation, reasoning, and efficiency of large language models. His contributions include tinyBenchmarks, model routing, and model fusion. Previously, he led the Statistical Large Language Modeling group at the MIT-IBM Watson AI Lab. He holds a PhD in Statistics from the University of Michigan.',
   },
+  {
+    name: 'Gautham Narayan',
+    affiliation: 'University of Illinois at Urbana-Champaign · NSF-Simons SkAI Institute',
+    url: 'https://gnarayan.github.io/',
+    photo: 'images/speakers/narayan.jpg',
+    bio: 'Gautham Narayan is an Associate Professor of Astronomy at the University of Illinois at Urbana-Champaign, Deputy Director for Astrophysics Research at the NSF-Simons SkAI Institute, Deputy Director of the Center for Astrophysical Surveys (CAPS) at UIUC/NCSA, and Spokesperson of the LSST Dark Energy Science Collaboration (DESC). His research spans observational cosmology, time-domain astrophysics, wide-field UV/optical/IR surveys, multi-messenger astrophysics, and the application of statistics, data science, and AI to astronomical datasets. He develops methods for real-time detection and classification of transients, Bayesian models for cosmological inference with Type Ia supernovae, and foundation AI models for astrophysical survey science in the era of the Vera C. Rubin Observatory and the Legacy Survey of Space and Time (LSST).',
+  },
 ];
 
 // `h` = display height in px, tuned so logos look balanced next to each other.

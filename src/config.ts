@@ -36,7 +36,8 @@ export const keyDates: { iso: string; label: string; title: string; note?: strin
   { iso: '2026-12-01', label: 'December 1, 2026', title: 'Speaker & abstract submission opens' },
   { iso: '2027-01-20', label: 'January 20, 2027', title: 'Registration opens' },
   { iso: '2027-02-01', label: 'February 1, 2027', title: 'Abstract submission closes' },
-  { iso: '2027-03-01', label: 'March 1, 2027', title: 'Accepted abstracts announced' },
+  { iso: '2027-02-10', label: 'February 10, 2027', title: 'Talk & poster notifications begin' },
+  { iso: '2027-03-01', label: 'March 1, 2027', title: 'Program finalized' },
   { iso: '2027-05-03', label: 'May 3–5, 2027', title: 'Cosmic Horizons Conference', note: 'University of Utah, Salt Lake City', highlight: true },
 ];
 
@@ -113,15 +114,16 @@ export const partnerGroups: { label: string; logos: Logo[] }[] = [
       { name: 'New York University', logo: 'images/logos/nyu.png', url: 'https://www.nyu.edu', h: 58 },
     ],
   },
-  {
-    label: 'With support from',
-    logos: [
-      { name: 'UVA AI Research Initiative', logo: 'images/logos/uva-ai.png', url: 'https://www.virginia.edu', h: 30 },
-      { name: 'Next Generation Very Large Array (ngVLA)', logo: 'images/logos/ngvla.png', url: 'https://ngvla.nrao.edu', h: 54 },
-      { name: 'North American ALMA Science Center (NAASC)', logo: 'images/logos/naasc.png', url: 'https://science.nrao.edu/facilities/alma', h: 42 },
-      { name: 'Center for Astrophysics | Harvard & Smithsonian', logo: 'images/logos/cfa.png', url: 'https://www.cfa.harvard.edu', h: 44 },
-    ],
-  },
+  // Supporters row (2026 was specific to the UVA/NRAO edition). Uncomment / replace with 2027 logos if needed.
+  //   {
+  //     label: 'With support from',
+  //     logos: [
+  //       { name: 'UVA AI Research Initiative', logo: 'images/logos/uva-ai.png', url: 'https://www.virginia.edu', h: 30 },
+  //       { name: 'Next Generation Very Large Array (ngVLA)', logo: 'images/logos/ngvla.png', url: 'https://ngvla.nrao.edu', h: 54 },
+  //       { name: 'North American ALMA Science Center (NAASC)', logo: 'images/logos/naasc.png', url: 'https://science.nrao.edu/facilities/alma', h: 42 },
+  //       { name: 'Center for Astrophysics | Harvard & Smithsonian', logo: 'images/logos/cfa.png', url: 'https://www.cfa.harvard.edu', h: 44 },
+  //     ],
+  //   },
 ];
 
 // Newest first.

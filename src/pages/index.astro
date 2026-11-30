@@ -4,7 +4,7 @@ import Timeline from '../components/Timeline.astro';
 import { conference, pastEditions, url } from '../config';
 
 const sections = [
-  { href: 'call-for-abstracts/', title: 'Call for Abstracts', text: 'Present your work on AI/ML methods in astronomy. Submission opens December 1, 2026.', status: 'Opens Dec 1', live: true },
+  { href: 'call-for-abstracts/', title: 'Call for Submissions', text: 'Present your work on AI/ML methods in astronomy. Submission opens December 1, 2026.', status: 'Opens Dec 1', live: true },
   { href: 'speakers/', title: 'Invited Speakers', text: 'Francisco Villaescusa-Navarro, Kate Storey-Fisher, Mikhail Yurochkin, and more to be announced.', status: 'Announced', live: true },
   { href: 'program/', title: 'Program', text: 'Three days of invited talks, contributed sessions and discussion.', status: 'Coming soon' },
   { href: 'registration/', title: 'Registration', text: 'Registration opens January 20, 2027. Fees and details coming soon.', status: 'Opens Jan 20' },
@@ -29,7 +29,7 @@ const sections = [
         </li>
       </ul>
       <div class="btns">
-        <a class="btn btn-primary" href={url('call-for-abstracts/')}>Call for Abstracts</a>
+        <a class="btn btn-primary" href={url('call-for-abstracts/')}>Call for Submissions</a>
         <a class="btn btn-ghost" href={url('dates/')}>Important Dates</a>
       </div>
     </div>
@@ -38,8 +38,8 @@ const sections = [
 
   <div class="notice">
     <div class="wrap">
-      <span><strong>Speaker &amp; abstract submission opens December 1, 2026.</strong></span>
-      <a href={url('call-for-abstracts/')}>Read the call for abstracts →</a>
+      <span><strong>Submissions open December 1, 2026.</strong></span>
+      <a href={url('call-for-abstracts/')}>Read the call for submissions →</a>
     </div>
   </div>
 
@@ -69,7 +69,7 @@ const sections = [
         <dl class="facts">
           <div><dt>When</dt><dd>{conference.datesLong}</dd></div>
           <div><dt>Where</dt><dd>{conference.building}<br />{conference.venue}, {conference.city}</dd></div>
-          <div><dt>Abstracts</dt><dd>Open December 1, 2026 – February 1, 2027</dd></div>
+          <div><dt>Submissions</dt><dd>Open December 1, 2026 – February 1, 2027</dd></div>
           <div><dt>Registration</dt><dd>Opens January 20, 2027</dd></div>
           <div><dt>Contact</dt><dd><a href={`mailto:${conference.contactEmail}`}>{conference.contactEmail}</a></dd></div>
         </dl>

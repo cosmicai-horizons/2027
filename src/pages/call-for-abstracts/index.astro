@@ -4,8 +4,8 @@ import PageHead from '../../components/PageHead.astro';
 import ComingSoon from '../../components/ComingSoon.astro';
 import { conference, url } from '../../config';
 ---
-<Base title="Call for Abstracts" description="Call for abstracts for the 3rd Annual Cosmic Horizons Conference, May 3–5, 2027, University of Utah. Submission opens December 1, 2026.">
-  <PageHead eyebrow="Speakers & abstracts" title="Call for Abstracts" intro="Share your work at the intersection of artificial intelligence and astronomy." />
+<Base title="Call for Submissions" description="Call for submissions for the 3rd Annual Cosmic Horizons Conference, May 3–5, 2027, University of Utah. Submission opens December 1, 2026.">
+  <PageHead eyebrow="Submissions" title="Call for Submissions" intro={`Share your work at the ${conference.edition} ${conference.name}.`} />
   <section class="section">
     <div class="wrap split">
       <div class="prose">
@@ -36,21 +36,20 @@ import { conference, url } from '../../config';
         </ul>
         <h2>Presentation formats</h2>
         <p>
-          Submitted abstracts will be considered for a <strong>contributed talk</strong> or a <strong>poster</strong>.
-          Notifications of talk and poster selections will begin on February 10, 2027, and the program will be finalized by March 1, 2027.
+          We accept submissions for <strong>contributed talks</strong> and <strong>posters</strong>.
         </p>
         <h2>Guidelines</h2>
         <ComingSoon>
           Abstract length and submission guidelines will be shared soon.
         </ComingSoon>
       </div>
-      <aside class="card" aria-label="Abstract deadlines">
-        <h3>Abstract deadlines</h3>
+      <aside class="card" aria-label="Submission deadlines">
+        <h3>Submission deadlines</h3>
         <dl class="facts">
           <div><dt>Submission opens</dt><dd>December 1, 2026</dd></div>
           <div><dt>Submission closes</dt><dd>February 1, 2027</dd></div>
-          <div><dt>Talk &amp; poster notifications begin</dt><dd>February 10, 2027</dd></div>
-          <div><dt>Program finalized</dt><dd>March 1, 2027</dd></div>
+          <div><dt>Decision notifications begin</dt><dd>February 10, 2027</dd></div>
+          <div><dt>Program announced</dt><dd>March 1, 2027</dd></div>
         </dl>
         <p style="margin:20px 0 0"><a href={url('dates/')}>All important dates →</a></p>
       </aside>

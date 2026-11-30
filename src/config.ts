@@ -33,11 +33,11 @@ export const conference = {
 // Dates shown to participants. `iso` is used for sorting and for
 // marking past milestones; `label` is what people read.
 export const keyDates: { iso: string; label: string; title: string; note?: string; highlight?: boolean }[] = [
-  { iso: '2026-12-01', label: 'December 1, 2026', title: 'Speaker & abstract submission opens' },
+  { iso: '2026-12-01', label: 'December 1, 2026', title: 'Submissions open' },
   { iso: '2027-01-20', label: 'January 20, 2027', title: 'Registration opens' },
-  { iso: '2027-02-01', label: 'February 1, 2027', title: 'Abstract submission closes' },
-  { iso: '2027-02-10', label: 'February 10, 2027', title: 'Talk & poster notifications begin' },
-  { iso: '2027-03-01', label: 'March 1, 2027', title: 'Program finalized' },
+  { iso: '2027-02-01', label: 'February 1, 2027', title: 'Submissions close' },
+  { iso: '2027-02-10', label: 'February 10, 2027', title: 'Decision notifications begin' },
+  { iso: '2027-03-01', label: 'March 1, 2027', title: 'Program announced' },
   { iso: '2027-05-03', label: 'May 3–5, 2027', title: 'Cosmic Horizons Conference', note: 'University of Utah, Salt Lake City', highlight: true },
 ];
 
@@ -144,7 +144,7 @@ export const pastEditions = [
 
 export const nav = [
   { href: '', label: 'Home' },
-  { href: 'call-for-abstracts/', label: 'Call for Abstracts' },
+  { href: 'call-for-abstracts/', label: 'Call for Submissions' },
   { href: 'dates/', label: 'Dates' },
   { href: 'speakers/', label: 'Speakers' },
   { href: 'program/', label: 'Program' },

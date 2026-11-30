@@ -48,7 +48,7 @@ export const scientificCommittee: Person[] = [
   { name: 'Jeff Phillips', affiliation: 'University of Utah', url: 'https://users.cs.utah.edu/~jeffp/' },
   { name: 'El Kindi Rezig', affiliation: 'University of Utah', url: 'https://elkindi.github.io' },
   { name: 'Ziad Al-Halah', affiliation: 'University of Utah', url: 'https://users.cs.utah.edu/~ziad/' },
-  { name: 'Kyle Dawson', affiliation: 'University of Utah', url: 'https://www.astro.utah.edu/~kdawson/' },
+  { name: 'Kyle Dawson', affiliation: 'University of Utah', url: 'https://profiles.faculty.utah.edu/u0634757' },
   { name: 'Marina Arnaudova', affiliation: 'NSF NOIRLab' },
   { name: 'Ilse Cleeves', affiliation: 'University of Virginia', url: 'https://sites.google.com/view/cleevesgroup/about-us' },
   { name: 'Alex Garcia', affiliation: 'Harvard-Smithsonian Center for Astrophysics', url: 'https://alexgarcia623.github.io/' },
@@ -58,7 +58,7 @@ export const localCommittee: Person[] = [
   { name: 'Jeff Phillips', affiliation: 'University of Utah', url: 'https://users.cs.utah.edu/~jeffp/' },
   { name: 'El Kindi Rezig', affiliation: 'University of Utah', url: 'https://elkindi.github.io' },
   { name: 'Ziad Al-Halah', affiliation: 'University of Utah', url: 'https://users.cs.utah.edu/~ziad/' },
-  { name: 'Kyle Dawson', affiliation: 'University of Utah', url: 'https://www.astro.utah.edu/~kdawson/' },
+  { name: 'Kyle Dawson', affiliation: 'University of Utah', url: 'https://profiles.faculty.utah.edu/u0634757' },
   { name: 'Simon Gonzalez', affiliation: 'University of Utah', url: 'https://simonpedrogonzalez.github.io/' },
 ];
 

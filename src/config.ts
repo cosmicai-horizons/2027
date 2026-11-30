@@ -92,7 +92,7 @@ export const invitedSpeakers: Speaker[] = [
     affiliation: 'University of Illinois at Urbana-Champaign · NSF-Simons SkAI Institute',
     url: 'https://gnarayan.github.io/',
     photo: 'images/speakers/narayan.jpg',
-    bio: 'Gautham Narayan is an Associate Professor of Astronomy at the University of Illinois at Urbana-Champaign, Deputy Director for Astrophysics Research at the NSF-Simons SkAI Institute, Deputy Director of the Center for Astrophysical Surveys (CAPS) at UIUC/NCSA, and Spokesperson of the LSST Dark Energy Science Collaboration (DESC). His research spans observational cosmology, time-domain astrophysics, wide-field UV/optical/IR surveys, multi-messenger astrophysics, and the application of statistics, data science, and AI to astronomical datasets. He develops methods for real-time detection and classification of transients, Bayesian models for cosmological inference with Type Ia supernovae, and foundation AI models for astrophysical survey science in the era of the Vera C. Rubin Observatory and the Legacy Survey of Space and Time (LSST).',
+    bio: 'Gautham Narayan is an Associate Professor of Astronomy at the University of Illinois at Urbana-Champaign, Deputy Director for Astrophysics Research at the NSF-Simons SkAI Institute, and Spokesperson of the LSST Dark Energy Science Collaboration (DESC). His research combines observational cosmology, time-domain astrophysics, statistical modeling, and artificial intelligence. He develops methods for real-time transient detection and cosmological inference using supernovae, and co-leads the development of SELDON, a foundation AI model for characterizing and forecasting astronomical transients.',
   },
 ];
 

@@ -22,7 +22,7 @@ export const conference = {
   contactEmail: 'simon.g@utah.edu',
   // Set this to the submission URL (Indico / EasyChair / form) when it exists.
   // While it is empty, the site shows "link coming soon" instead of a button.
-  abstractSubmissionUrl: '',
+  abstractSubmissionUrl: 'https://easychair.org/conferences/?conf=ch2027',
   // Set this when registration is live.
   registrationUrl: '',
   heroCredit: 'W. M. Keck Observatory / Adam Makarenko',

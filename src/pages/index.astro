@@ -4,7 +4,7 @@ import Timeline from '../components/Timeline.astro';
 import { conference, pastEditions, url } from '../config';
 
 const sections = [
-  { href: 'call-for-abstracts/', title: 'Call for Submissions', text: 'Present your work on AI/ML methods in astronomy. Submission opens December 1, 2026.', status: 'Opens Dec 1', live: true },
+  { href: 'call-for-abstracts/', title: 'Call for Submissions', text: 'Present your work on AI/ML methods in astronomy. Submissions are open until February 1, 2027.', status: 'Open now', live: true },
   { href: 'speakers/', title: 'Invited Speakers', text: 'Francisco Villaescusa-Navarro, Kate Storey-Fisher, Mikhail Yurochkin, Gautham Narayan, and more to be announced.', status: 'Announced', live: true },
   { href: 'program/', title: 'Program', text: 'Three days of invited talks, contributed sessions and discussion.', status: 'Coming soon' },
   { href: 'registration/', title: 'Registration', text: 'Registration opens January 20, 2027. Fees and details coming soon.', status: 'Opens Jan 20' },
@@ -29,7 +29,8 @@ const sections = [
         </li>
       </ul>
       <div class="btns">
-        <a class="btn btn-primary" href={url('call-for-abstracts/')}>Call for Submissions</a>
+        {conference.abstractSubmissionUrl && <a class="btn btn-primary" href={conference.abstractSubmissionUrl} target="_blank" rel="noopener noreferrer">Submit now ↗</a>}
+        <a class={conference.abstractSubmissionUrl ? 'btn btn-ghost' : 'btn btn-primary'} href={url('call-for-abstracts/')}>Call for Submissions</a>
         <a class="btn btn-ghost" href={url('dates/')}>Important Dates</a>
       </div>
     </div>
@@ -38,7 +39,7 @@ const sections = [
 
   <div class="notice">
     <div class="wrap">
-      <span><strong>Submissions open December 1, 2026.</strong></span>
+      <span><strong>Submissions are now open</strong> · Deadline February 1, 2027</span>
       <a href={url('call-for-abstracts/')}>Read the call for submissions →</a>
     </div>
   </div>

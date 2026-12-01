@@ -4,7 +4,7 @@ import PageHead from '../../components/PageHead.astro';
 import ComingSoon from '../../components/ComingSoon.astro';
 import { conference, url } from '../../config';
 ---
-<Base title="Call for Submissions" description="Call for submissions for the 3rd Annual Cosmic Horizons Conference, May 3–5, 2027, University of Utah. Submission opens December 1, 2026.">
+<Base title="Call for Submissions" description="Call for submissions for the 3rd Annual Cosmic Horizons Conference, May 3–5, 2027, University of Utah. Submissions are open until February 1, 2027.">
   <PageHead eyebrow="Submissions" title="Call for Submissions" intro={`Share your work at the ${conference.edition} ${conference.name}.`} />
   <section class="section">
     <div class="wrap split">
@@ -16,7 +16,8 @@ import { conference, url } from '../../config';
         </p>
         <h2>How to submit</h2>
         {conference.abstractSubmissionUrl ? (
-          <p><a class="btn btn-primary" href={conference.abstractSubmissionUrl}>Submit an abstract</a></p>
+          <p>Submissions are open until February 1, 2027 through EasyChair.</p>
+          <p><a class="btn btn-primary" href={conference.abstractSubmissionUrl} target="_blank" rel="noopener noreferrer">Submit on EasyChair ↗</a></p>
         ) : (
           <ComingSoon title="Submission opens December 1, 2026">
             The submission link and abstract guidelines will be posted on this page when submission opens.
